@@ -1,28 +1,12 @@
-// service-worker.js — gerado pelo Mini SK em 08/12/2026, 11:24:45
+// service-worker.js — gerado pelo Mini SK em 09/12/2026, 02:24:20
 // Não precisa mexer: ele guarda sozinho o que o app usa.
 const PREFIXO = 'sk-ai-studio-pc-3-1-';
-const CACHE = PREFIXO + 'mxesjc2i';
+const CACHE = PREFIXO + 'mxfoo7l0';
 // Lista feita automaticamente (para funcionar sem internet logo após instalar)
 const GUARDAR = [
   "./",
-  "./app/favicon.ico",
-  "./app/icons/apple-touch-icon.png",
-  "./app/icons/icon-16.png",
-  "./app/icons/icon-32.png",
-  "./app/icons/icon-48.png",
-  "./app/icons/icon-72.png",
-  "./app/icons/icon-96.png",
-  "./app/icons/icon-128.png",
-  "./app/icons/icon-144.png",
-  "./app/icons/icon-152.png",
-  "./app/icons/icon-180.png",
   "./app/icons/icon-192.png",
-  "./app/icons/icon-384.png",
   "./app/icons/icon-512.png",
-  "./app/icons/icon.svg",
-  "./app/icons/maskable-192.png",
-  "./app/icons/maskable-512.png",
-  "./app/icons/maskable.svg",
   "./app/index.html",
   "./app/js/ais-tudo.js",
   "./app/js/celular-firme.js",
@@ -52,8 +36,6 @@ const GUARDAR = [
   "./app/kits/voz-francisco.py",
   "./app/lib/jszip.min.js",
   "./app/lib/segredos.js",
-  "./app/manifest.json",
-  "./app/service-worker.js",
   "./electron/instalar.nsh",
   "./electron/main.cjs",
   "./electron/navegador.html",

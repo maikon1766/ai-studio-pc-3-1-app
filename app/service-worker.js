@@ -1,7 +1,7 @@
-// service-worker.js — gerado pelo Mini SK em 08/12/2026, 11:24:35
+// service-worker.js — gerado pelo Mini SK em 09/12/2026, 02:24:23
 // Não precisa mexer: ele guarda sozinho o que o app usa.
 const PREFIXO = 'sk-ai-studio-pc-';
-const CACHE = PREFIXO + 'mxesj4vk';
+const CACHE = PREFIXO + 'mxfoo9wm';
 // Lista feita automaticamente (para funcionar sem internet logo após instalar)
 const GUARDAR = [
   "./",

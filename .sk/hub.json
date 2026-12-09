@@ -7,14 +7,16 @@
       "nome": "AI Studio PC",
       "desc": "",
       "on": true,
-      "icone": "app/icons/icon-192.png"
+      "icone": "app/icons/icon-192.png",
+      "emoji": "🖨️"
     },
     {
       "path": "electron/navegador.html",
       "nome": "🌐 Navegador — Mini SK",
       "desc": "",
       "on": false,
-      "icone": ""
+      "icone": "",
+      "emoji": "✍️"
     }
   ],
   "sub": "",

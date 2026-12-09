@@ -108,6 +108,7 @@ public class MainActivity extends Activity {
         }
 
         web = new WebView(this);
+        web.setOverScrollMode(View.OVER_SCROLL_NEVER); // 🧷 sem chiclete (o Android não estica a tela)
         WebSettings s = web.getSettings();
         s.setJavaScriptEnabled(true);
         s.setDomStorageEnabled(true);
@@ -316,7 +317,8 @@ public class MainActivity extends Activity {
             while ((n = in.read(buf)) > 0) b.write(buf, 0, n);
             in.close();
             String html = new String(b.toByteArray(), StandardCharsets.UTF_8);
-            String tag = "<script src=\"/assets/__ponte.js\"></script>";
+            // 🧷 sem chiclete: nenhuma parte da tela estica quando chega no fim (05/12-F)
+            String tag = "<style>html,body,*{overscroll-behavior:none!important}</style><script src=\"/assets/__ponte.js\"></script>";
             String baixo = html.toLowerCase();
             int i = baixo.indexOf("<head");
             if (i >= 0) { int f = baixo.indexOf('>', i); html = html.substring(0, f + 1) + tag + html.substring(f + 1); }
@@ -575,6 +577,7 @@ public class MainActivity extends Activity {
         navCaixa.addView(barra, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
 
         nav = new WebView(this);
+        nav.setOverScrollMode(View.OVER_SCROLL_NEVER); // 🧷 sem chiclete
         WebSettings s = nav.getSettings();
         s.setJavaScriptEnabled(true);
         s.setDomStorageEnabled(true);
